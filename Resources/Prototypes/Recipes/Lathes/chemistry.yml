@@ -116,3 +116,14 @@
     Steel: 200
     Plastic: 300
     Glass: 500
+
+# Omu start
+- type: latheRecipe
+  id: ReinforcedJug
+  result: ReinforcedJug
+  completetime: 6
+  materials:
+    Plastic: 400
+    Steel: 100
+    Silver: 25
+# Omu end
