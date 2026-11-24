@@ -12,7 +12,7 @@
         beaker:
           maxVol: 400
     - type: Sprite
-      sprite: _NF/Objects/Specific/Chemistry/reinforced_jug.rsi
+      sprite: _Omu/Objects/Specific/Chemistry/reinforced_jug.rsi
       layers:
       - state: icon
       - state: stopper
@@ -25,7 +25,7 @@
       size: Large
       shape:
       - 0,0,2,2
-      sprite: _NF/Objects/Specific/Chemistry/reinforced_jug.rsi
+      sprite: _Omu/Objects/Specific/Chemistry/reinforced_jug.rsi
       inhandVisuals:
         left:
         - state: inhand-left
