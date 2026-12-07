@@ -432,3 +432,37 @@
     - ClothMade
     - Recyclable
     - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadHatArmoredCC, ClothingHeadBase, BaseCentcommContraband]
+  id: ClothingHeadHatWitchBlueshield
+  name: blueshield's officer's wide-brimmed hat
+  description: For officers so capable that its questioned if they are under otherworldly influence.
+  components:
+  - type: Sprite
+    sprite: _Omu/Clothing/Hats/blueshield_witchhat.rsi
+  - type: Clothing
+    sprite: _Omu/Clothing/Hats/blueshield_witchhat.rsi
+  - type: Tag
+    tags:
+    - ClothMade
+    - WhitelistChameleon
+  - type: Armor
+    coverage:
+    - Head
+    traumaDeductions:
+      Dismemberment: 0.3
+      OrganDamage: 0.3
+      BoneDamage: 0.3
+      VeinsDamage: 0
+      NerveDamage: 0
+    modifiers:
+      coefficients:
+        Blunt: 0.3
+        Slash: 0.3
+        Piercing: 0.3
+        Heat: 0.3
+        Radiation: 0.75
+        Caustic: 0.75
+  - type: ExplosionResistance
+    damageCoefficient: 0.75

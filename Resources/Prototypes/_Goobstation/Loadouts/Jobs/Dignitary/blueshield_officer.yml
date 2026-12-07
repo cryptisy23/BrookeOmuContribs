@@ -43,6 +43,13 @@
   equipment:
     head: ClothingHeadHatUshankaBlueshield
 
+- type: loadout
+  id: BlueshieldOfficerHeadWitch
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterBSO
+  equipment:
+    neck: ClothingHeadHatWitchBlueshield
 
 - type: loadout
   id: BlueshieldOfficerEnvirohelm
