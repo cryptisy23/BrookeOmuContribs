@@ -19,6 +19,16 @@
   equipment:
     jumpsuit: ClothingUniformBlackBlueShieldOfficerTurtleneckSkirt
 
+# Hat
+
+- type: loadout
+  id: BlueshieldOfficerHeadWitch
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterBSO
+  equipment:
+    neck: ClothingHeadHatWitchBlueshield
+
 # Eyes
 - type: loadout
   id: BSOGlasses
