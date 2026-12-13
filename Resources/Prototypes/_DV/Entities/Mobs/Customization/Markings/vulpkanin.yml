@@ -394,7 +394,7 @@
   id: VulpTailBushy
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, IPC]
+  speciesRestriction: [Vulpkanin]
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: bushfluff
@@ -430,7 +430,7 @@
   id: VulpTailCorgiAnimated # Omu, Tailwag
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, IPC]
+  speciesRestriction: [Vulpkanin]
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: corgi_wag

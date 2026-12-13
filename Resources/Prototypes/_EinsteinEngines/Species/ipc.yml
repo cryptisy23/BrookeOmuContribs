@@ -52,6 +52,7 @@
     LFoot: MobIPCLFoot
     RFoot: MobIPCRFoot
     Wings: MobHumanoidAnyMarking
+  - type: ToggleableWagging # Omu - Tail wag
 
 - type: markingPoints
   id: MobIPCMarkingLimits
